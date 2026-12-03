@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi! I’m orriginalo — a beginner developer exploring everything in the programming world.<br>🧑‍💻 I write both Backend and Frontend, preferably running in Docker 🐳 :)<br><br>Favorite technologies:<br>Golang | Python | Vue 3 | Docker | PostgreSQL | SQLite<br>
+👋 Hi! I’m rune d'luxe <sub>(formerly orriginalo)</sub> — a beginner developer exploring everything in the programming world.<br>🧑‍💻 I write both Backend and Frontend, preferably running in Docker 🐳 :)<br><br>Favorite technologies:<br>Golang | Python | Vue 3 | Docker | PostgreSQL | SQLite<br>
 
 
 # 💻 Tech Stack:
